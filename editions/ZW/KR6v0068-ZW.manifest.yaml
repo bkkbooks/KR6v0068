@@ -1,0 +1,76 @@
+canonical_identifier: bkk:krp/KR6v0068/ZW/v1
+canonical_location: https://kanripo.org/bkk/KR6v0068/ZW/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 進新譯大方廣佛花嚴經表
+  identifiers:
+    krp: KR6v0068
+    cbeta: ZW06n0056
+    cbeta_old_id: ZW06n0056
+    authorityid: CA0008461
+    json_key: ZW0056
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW06/ZW06n0056.xml
+    old_id: ZW06n0056
+  edition:
+    short: ZW
+assets:
+  parts:
+  - {seq: 1, filename: KR6v0068_001-ZW.yaml, hash: 'sha256:5bb03fdaf41760dd40ea82ea306e8d82d9d349946e43cb70dc78859e8fd360ff'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0068_001-ZW.markers.yaml, hash: 'sha256:e1e3882745b4d32642f9c763d9ab11eebd9c9cdd86586f0d58f980f11451b867'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0068_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 2329
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0068_ZW_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 題解
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0068_ZW_001-mulu-2
+    span:
+    - body
+    - 723
+    - 723
+  label: 錄文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0068_ZW_001-mulu-3
+    span:
+    - body
+    - 725
+    - 725
+  label: 進新譯大方廣佛花嚴經表
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0068_ZW_001-mulu-4
+    span:
+    - body
+    - 1347
+    - 1347
+  label: 大周新譯大方廣佛花嚴經總目一卷
+  type: mulu
+  level: 1
+hash: sha256:192e73aa139d09dc2a9d281ac8832ae68047e67a3f71f913ed565b149a23ba67
