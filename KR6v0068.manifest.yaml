@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR6v0068_001.yaml, hash: 'sha256:79e79a232697d8e8ddafb858c313d4ce97d6c000d93bfde6625f6c7305c1b96a'}
+  - {seq: 1, filename: KR6v0068_001.yaml, hash: 'sha256:5bb03fdaf41760dd40ea82ea306e8d82d9d349946e43cb70dc78859e8fd360ff'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0068_001.markers.yaml, hash: 'sha256:35f0ce264626383bfe72267e24b8ca88b4f3f446b0216f0806e7b0ff9f6d91a0'}
+  - {seq: 1, role: markers, filename: assets/KR6v0068_001.markers.yaml, hash: 'sha256:9c86806190bcbb5c8c1fe2037a7e4abf25daf0b57797840808557a3abfd69355'}
 table_of_contents:
 - ref:
     seq: 1
@@ -70,9 +70,6 @@ table_of_contents:
   label: 大周新譯大方廣佛花嚴經總目一卷
   type: mulu
   level: 1
-hash: sha256:f0efbd2066a10bce8dfb2dca6773113bd3955a4013fcedad44b9bb7ea809edd5
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:6180c362db8b074668c3515f71fd9cadea00dd59b593ba6b46a8577ca646e036
 editions:
 - short: ZW
