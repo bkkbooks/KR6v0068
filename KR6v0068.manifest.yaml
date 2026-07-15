@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0068/v1
 canonical_location: https://kanripo.org/bkk/KR6v0068/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 進新譯大方廣佛花嚴經表
   identifiers:
@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR6v0068_001.yaml, hash: 'sha256:5bb03fdaf41760dd40ea82ea306e8d82d9d349946e43cb70dc78859e8fd360ff'}
+  - {seq: 1, filename: KR6v0068_001.yaml, hash: 'sha256:4a1ba727cd1d02c61e3f0d499abeff6c80e3591b294bd07cc3609dc80251deb5'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0068_001.markers.yaml, hash: 'sha256:9c86806190bcbb5c8c1fe2037a7e4abf25daf0b57797840808557a3abfd69355'}
+  - {seq: 1, role: markers, filename: assets/KR6v0068_001.markers.yaml, hash: 'sha256:d1dab15716caea68730cff9b199251fb2f417d5a452fd021e29af8d8c1c1dcef'}
 table_of_contents:
 - ref:
     seq: 1
@@ -70,6 +70,9 @@ table_of_contents:
   label: 大周新譯大方廣佛花嚴經總目一卷
   type: mulu
   level: 1
-hash: sha256:6180c362db8b074668c3515f71fd9cadea00dd59b593ba6b46a8577ca646e036
+hash: sha256:7288a26419a2ad3eafb772c4f5245dd69872c91932efaaba0681e13be931ea09
 editions:
 - short: ZW
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
